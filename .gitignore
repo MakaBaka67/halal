@@ -4,8 +4,6 @@ out/
 build/
 dist/
 
-.env
-.env.local
 .env*.local
 
 *.tsbuildinfo
@@ -16,10 +14,10 @@ next-env.d.ts
 npm-debug.log*
 pnpm-debug.log*
 coverage/
-.vscode/
 .idea/
 
 # Claude
 .claude/
 .claude
 CLAUDE.md
+config.bat

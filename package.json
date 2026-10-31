@@ -5,9 +5,9 @@
   "license": "MIT",
   "description": "A directory of halal food around UNILAG that is honest about how it knows.",
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
+    "dev": "node init && next dev",
+    "build": "node init && next build",
+    "start": "node init && next start",
     "test": "vitest run",
     "test:watch": "vitest",
     "validate": "node scripts/check-no-emojis.mjs && node --experimental-strip-types scripts/validate-vendors.mts",
